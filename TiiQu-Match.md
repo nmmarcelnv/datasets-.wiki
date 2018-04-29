@@ -23,7 +23,7 @@ various expert attributes relate to job success and performance. For instance, s
 that on a scale of 0-1, work sample correlates with performance with a score of 0.54.
 Interestingly, integrity/honesty (qualities which we separately quantify using the Trust Quotient)
 were found to be better predictors of performance (score of 0.41) than biographical information
-(education, training, work experience, interests), which scored only 0.35 [1](Ryan, Ann Marie, and Nancy T. Tippins. Attracting and selecting: What psychological research tells us. Human Resource Management 43, no.4, 2004). However, these
+(education, training, work experience, interests), which scored only 0.35 `[1]` (Ryan, Ann Marie, and Nancy T. Tippins. Attracting and selecting: What psychological research tells us. Human Resource Management 43, no.4, 2004). However, these
 findings have not been widely embraced by HR practitioners, possibly because of the
 extensive amount of time and effort required to isolate key job performance indicators from
 research studies. Consequently, employers often rely on their “gut instincts” and misconceptions
@@ -96,10 +96,17 @@ age discrimination is ethically wrong and must be avoided. This section will be 
 
 
 
+## References
 
-
-
-
+[1] : Ryan, Ann Marie, and Nancy T. Tippins. "Attracting and selecting: What psychological research tells us." Human
+Resource Management 43, no. 4 (2004): 305-318.
+[2] : Rynes, Sara L., Kenneth G. Brown, and Amy E. Colbert. "Seven common misconceptions about human resource
+practices: Research findings versus practitioner beliefs." The Academy of Management Executive 16, no. 3 (2002):92-103.
+[3] : Stephens, Bryan, Rajiv Garg, and John Butler. "'Which Way I Ought to Go?” Career Trajectories of Entrepreneurs,
+Executives, and Senior Managers in High-Tech." (2018).
+[4] : Ployhart, Robert E. "Staffing in the 21st century: New challenges and strategic opportunities." Journal of
+management 32, no. 6 (2006): 868-897.
+[5] : https://www.quora.com/How-does-LinkedIns-recommendation-system-work
 
 
 
