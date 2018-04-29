@@ -11,7 +11,8 @@ collaborations by minimizing uncertainties and facilitating smart contracts.
 
 ## Contents
 
-- [Preliminaries and Definitions](#preliminaries-and-definitions)
+- [Preliminaries](#preliminaries)
+- [Staffing challenges and online job recommendations](#staffing-challenges-and-online-job-recommendations)
 - [Algorithm](#algorithm)
 - [Ethical Considerations](#ethical-considerations)
 - [Open Questions](#open-questions)
