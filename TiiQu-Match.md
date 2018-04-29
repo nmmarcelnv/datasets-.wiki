@@ -55,7 +55,7 @@ While this approach is useful in some way, a number of very important questions 
 recommended candidate is trustworthy and actually fit for the job is never addressed. 
 - Second, recommending jobs to people is different from recommending movies. While it's OK to recommend movies to 
 a user, it does not make sense to recommend users to movies. But such a bilateral approach is what is needed for job recommendations
-[5](Jochen Malinowski and Tobias Keim: Matching People and Jobs: A Bilateral Recommendation Approach. Proceedings of the 39th Hawaii International Conference on System Sciences, 2006) 
+[6]. 
 - Third, employers are always looking for the best match, so are employees. Hence, there must be a mechanism to perform fair and objective comparison among users before final recommendations are made.
 
 
@@ -63,6 +63,7 @@ a user, it does not make sense to recommend users to movies. But such a bilatera
 The TiiQu Suitability algorithm is bilateral recommendation engine that aims to:
 - Match candidates to tasks for which they possess the skills and abilities to complete.  
 - Match employees to employers (or teams) with whom they are able to collaborate successfully.  
+ 
 In this regard, the algorithm consists of a top-level recommendation engine (profile filter) to 
 perform personalized recommendations based on skills,
 and the TiiQu-Match to perform a more screened pairing of employers with employees. 
@@ -103,7 +104,7 @@ Executives, and Senior Managers in High-Tech." (2018).
 [4] : Ployhart, Robert E. "Staffing in the 21st century: New challenges and strategic opportunities." Journal of
 management 32, no. 6 (2006): 868-897.       
 [5] : https://www.quora.com/How-does-LinkedIns-recommendation-system-work    
-
+[6] : Jochen Malinowski and Tobias Keim: Matching People and Jobs: A Bilateral Recommendation Approach. Proceedings of the 39th Hawaii International Conference on System Sciences, 2006    
 
 
 
