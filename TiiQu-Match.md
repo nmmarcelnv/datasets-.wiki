@@ -23,27 +23,23 @@ various expert attributes relate to job success and performance. For instance, s
 that on a scale of 0-1, work sample correlates with performance with a score of 0.54.
 Interestingly, integrity/honesty (qualities which we separately quantify using the Trust Quotient)
 were found to be better predictors of performance (score of 0.41) than biographical information
-(education, training, work experience, interests), which scored only 0.35 `[1]` (Ryan, Ann Marie, and Nancy T. Tippins. Attracting and selecting: What psychological research tells us. Human Resource Management 43, no.4, 2004). However, these
+(education, training, work experience, interests), which scored only 0.35 [1]. However, these
 findings have not been widely embraced by HR practitioners, possibly because of the
 extensive amount of time and effort required to isolate key job performance indicators from
 research studies. Consequently, employers often rely on their “gut instincts” and misconceptions
 in making hiring decisions, and this can be costly for organizations. For instance a study
 conducted with a sample of 5000 HR management members found that 72% agreed that
 conscientiousness is a better predictor of employee performance than intelligence, whereas
-research evidence suggest that this judgment may actually incorrect [2](Rynes, Sara L., Kenneth G. Brown, and Amy E. Colbert. 
-Seven common misconceptions about human resource practices: 
-Research findings versus practitioner beliefs. The Academy of Management Executive 16, no. 3, 2002). Also in a recent survey of
+research evidence suggest that this judgment may actually incorrect [2]. Also in a recent survey of
 working U.S. adults in their 30s, 73% of respondents expressed some level of dissatisfaction
 with their jobs, reflecting a serious mismatch between career ambitions of employees and the
-jobs responsibilities they currently occupy [3](Stephens, Bryan, Rajiv Garg, and John Butler. Which Way I Ought to Go? 
-Career Trajectories of Entrepreneurs, Executives, and Senior Managers in High-Tech. 2018). It is no secret that loss of interest and
+jobs responsibilities they currently occupy [3]. It is no secret that loss of interest and
 dissatisfaction are often associated with low performance on the job.
 
 ## Staffing challenges and online job recommendations
 A survey of 33,000 employers from 23 countries found that 40% of them had difficulties in finding
 and hiring the desired talent, and approximately 90% of nearly 7,000 managers indicated that talent
-acquisition and retention were becoming more difficult [4](Ployhart, Robert E. Staffing in the 21st century:
-New challenges and strategic opportunities. Journal of management 32, no. 6, 2006). As 21st century trends drive towards
+acquisition and retention were becoming more difficult [4]. As 21st century trends drive towards
 digitization, many online professional platforms have emerged with the goal to help
 professionals find employers and vice versa. Online professional platforms typical adopt a
 strategy based on Recommender Systems, in which some algorithm gathers information from a
@@ -51,7 +47,7 @@ user’s profile and activities, and uses this information to recommend jobs tha
 interest to the user. Similarly, the engine can recommend user profiles which might be of interest
 to an employer. These systems are similar to the algorithm that Amazon uses to recommend
 items to their customer, or the Netflix movie recommender engine. For example, LinkedIn has a
-“Similar Profiles” [5](https://www.quora.com/How-does-LinkedIns-recommendation-system-work) recommender which recommends candidates with similar profiles to
+“Similar Profiles” [5] recommender which recommends candidates with similar profiles to
 employers after the latter have found a candidate they like.
 This is in the spirit of "users who watched that movie also watched these movies".
 While this approach is useful in some way, a number of very important questions are overlooked.    
@@ -99,14 +95,14 @@ age discrimination is ethically wrong and must be avoided. This section will be 
 ## References
 
 [1] : Ryan, Ann Marie, and Nancy T. Tippins. "Attracting and selecting: What psychological research tells us." Human
-Resource Management 43, no. 4 (2004): 305-318.
+Resource Management 43, no. 4 (2004): 305-318.     
 [2] : Rynes, Sara L., Kenneth G. Brown, and Amy E. Colbert. "Seven common misconceptions about human resource
-practices: Research findings versus practitioner beliefs." The Academy of Management Executive 16, no. 3 (2002):92-103.
+practices: Research findings versus practitioner beliefs." The Academy of Management Executive 16, no. 3 (2002):92-103.      
 [3] : Stephens, Bryan, Rajiv Garg, and John Butler. "'Which Way I Ought to Go?” Career Trajectories of Entrepreneurs,
-Executives, and Senior Managers in High-Tech." (2018).
+Executives, and Senior Managers in High-Tech." (2018).       
 [4] : Ployhart, Robert E. "Staffing in the 21st century: New challenges and strategic opportunities." Journal of
-management 32, no. 6 (2006): 868-897.
-[5] : https://www.quora.com/How-does-LinkedIns-recommendation-system-work
+management 32, no. 6 (2006): 868-897.       
+[5] : https://www.quora.com/How-does-LinkedIns-recommendation-system-work    
 
 
 
